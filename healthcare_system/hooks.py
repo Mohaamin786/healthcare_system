@@ -1,7 +1,7 @@
 app_name = "healthcare_system"
-app_title = "mednuva"
-app_publisher = "mohamed"
-app_description = "your health is of our importance "
+app_title = "healthcare system"
+app_publisher = "moha"
+app_description = "your health is of our importance"
 app_email = "mohaamin325@gmail.com"
 app_license = "mit"
 
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "healthcare_system",
 # 		"logo": "/assets/healthcare_system/logo.png",
-# 		"title": "mednuva",
+# 		"title": "healthcare system",
 # 		"route": "/healthcare_system",
 # 		"has_permission": "healthcare_system.api.permission.has_app_permission"
 # 	}
