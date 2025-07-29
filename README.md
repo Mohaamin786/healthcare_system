@@ -1,6 +1,6 @@
 ### healthcare system
 
-your health is of our importance
+a system manages all your healthcare needs 
 
 ### Installation
 

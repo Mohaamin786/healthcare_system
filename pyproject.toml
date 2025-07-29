@@ -1,9 +1,9 @@
 [project]
 name = "healthcare_system"
 authors = [
-    { name = "moha", email = "mohaamin325@gmail.com"}
+    { name = "mohamed", email = "mohaamin325@gmail.com"}
 ]
-description = "your health is of our importance"
+description = "a system manages all your healthcare needs "
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]
