@@ -1,6 +1,6 @@
 ### healthcare system
 
-a system manages all your healthcare needs 
+for all your healthcare needs 
 
 ### Installation
 

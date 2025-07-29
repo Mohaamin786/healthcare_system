@@ -3,7 +3,7 @@ name = "healthcare_system"
 authors = [
     { name = "mohamed", email = "mohaamin325@gmail.com"}
 ]
-description = "a system manages all your healthcare needs "
+description = "for all your healthcare needs "
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

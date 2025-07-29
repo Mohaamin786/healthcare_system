@@ -1,7 +1,7 @@
 app_name = "healthcare_system"
 app_title = "healthcare system"
 app_publisher = "mohamed"
-app_description = "a system manages all your healthcare needs "
+app_description = "for all your healthcare needs "
 app_email = "mohaamin325@gmail.com"
 app_license = "mit"
 
