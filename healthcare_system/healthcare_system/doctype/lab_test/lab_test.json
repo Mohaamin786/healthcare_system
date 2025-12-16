@@ -1,0 +1,158 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-12 12:35:51.253489",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ggud",
+  "amended_from",
+  "patient",
+  "doctor",
+  "appointment",
+  "test_date",
+  "test_name",
+  "result_value",
+  "result_description",
+  "normal_range",
+  "is_abnormal",
+  "status",
+  "approved_by"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ggud",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "lab test",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "patientss"
+  },
+  {
+   "fieldname": "doctor",
+   "fieldtype": "Link",
+   "label": "Doctor",
+   "options": "Doctor"
+  },
+  {
+   "fieldname": "appointment",
+   "fieldtype": "Link",
+   "label": "Appointment",
+   "options": "appointments"
+  },
+  {
+   "fieldname": "test_date",
+   "fieldtype": "Data",
+   "label": "Test Date"
+  },
+  {
+   "fieldname": "test_name",
+   "fieldtype": "Link",
+   "label": "Test Name",
+   "options": "Lab Test Template"
+  },
+  {
+   "fieldname": "result_value",
+   "fieldtype": "Data",
+   "label": "Result Value"
+  },
+  {
+   "fieldname": "result_description",
+   "fieldtype": "Text Editor",
+   "label": "Result Description"
+  },
+  {
+   "fieldname": "normal_range",
+   "fieldtype": "Small Text",
+   "label": "Normal Range"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_abnormal",
+   "fieldtype": "Check",
+   "label": "Is Abnormal"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "status",
+   "options": "Draft\ncompleted\ncancelled"
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Link",
+   "label": "Approved By",
+   "options": "User"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-12 13:30:50.071260",
+ "modified_by": "Administrator",
+ "module": "healthcare system",
+ "name": "lab test",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Laboratory Staff",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "physician",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "patient",
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

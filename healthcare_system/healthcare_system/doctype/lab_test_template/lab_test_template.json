@@ -1,0 +1,62 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-12 12:45:53.013042",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_dy98",
+  "test_name",
+  "test_code",
+  "description",
+  "sample_type",
+  "normal_range"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_dy98",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "test_name",
+   "fieldtype": "Data",
+   "label": "Test Name"
+  },
+  {
+   "fieldname": "test_code",
+   "fieldtype": "Data",
+   "label": "Test code"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Data",
+   "label": "Description"
+  },
+  {
+   "fieldname": "sample_type",
+   "fieldtype": "Select",
+   "label": "Sample type ",
+   "options": "Blood sample\nUrine sample\nSwabs\nRespiratory samples\nBody fluid samples\nothers"
+  },
+  {
+   "fieldname": "normal_range",
+   "fieldtype": "Small Text",
+   "label": "Normal Range",
+   "options": "e.g 120-140 mg/dL"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-12 13:02:39.672208",
+ "modified_by": "Administrator",
+ "module": "healthcare system",
+ "name": "Lab Test Template",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
